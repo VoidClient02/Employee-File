@@ -1,0 +1,1 @@
+Number of employees earning above 5000 is: 2

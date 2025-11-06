@@ -1,0 +1,4 @@
+John,4500
+Mary,5200
+Peter,3900
+Susan,6100
